@@ -2,10 +2,9 @@
   "name": "muhammad-saim-portfolio-cv",
   "version": "1.0.0",
   "description": "Personal Robotics & AI Engineering Portfolio and International CERN CV for Muhammad Saim",
-  "main": "server.js",
   "scripts": {
-    "start": "node server.js",
-    "dev": "node server.js"
+    "start": "node scripts/local_server.js",
+    "dev": "node scripts/local_server.js"
   },
   "keywords": [
     "robotics",

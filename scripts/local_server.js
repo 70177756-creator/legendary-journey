@@ -3,7 +3,7 @@ const fs = require('fs');
 const path = require('path');
 
 // Load .env variables if present (zero external dependencies)
-const envPath = path.join(__dirname, '.env');
+const envPath = path.join(__dirname, '..', '.env');
 if (fs.existsSync(envPath)) {
   const lines = fs.readFileSync(envPath, 'utf8').split(/\r?\n/);
   for (const line of lines) {
@@ -18,11 +18,11 @@ if (fs.existsSync(envPath)) {
   }
 }
 
-const profileHandler = require('./api/profile');
-const contactHandler = require('./api/contact');
+const profileHandler = require('../api/profile');
+const contactHandler = require('../api/contact');
 
 const PORT = Number(process.env.PORT) || 3000;
-const PUBLIC_DIR = path.join(__dirname, 'public');
+const PUBLIC_DIR = path.join(__dirname, '..', 'public');
 
 const MIME_TYPES = {
   '.html': 'text/html; charset=utf-8',
