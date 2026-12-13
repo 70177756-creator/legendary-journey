@@ -1,19 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <defs>
-    <linearGradient id="bgGrad" x1="4" y1="4" x2="60" y2="60" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0B192E"/>
-      <stop offset="100%" stop-color="#070D18"/>
-    </linearGradient>
-    <linearGradient id="accentGrad" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#38BDF8"/>
-      <stop offset="100%" stop-color="#2563EB"/>
-    </linearGradient>
-  </defs>
-  <rect x="3" y="3" width="58" height="58" rx="14" fill="url(#bgGrad)" stroke="url(#accentGrad)" stroke-width="2.5"/>
-  <!-- Kinematic joint nodes & monogram M + S -->
-  <path d="M14 44V20L24 33L34 20V44" stroke="#F8FAFC" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M50 23C50 20.5 47.5 19 44 19C40.2 19 38 21 38 23.8C38 29.5 50 28.5 50 35.5C50 39.2 47.2 42 43.2 42C39.8 42 37.5 40.5 36.8 38.5" stroke="url(#accentGrad)" stroke-width="3.6" stroke-linecap="round"/>
-  <circle cx="14" cy="20" r="2.6" fill="#38BDF8"/>
-  <circle cx="34" cy="20" r="2.6" fill="#38BDF8"/>
-  <circle cx="50" cy="44" r="2.4" fill="#F59E0B"/>
+  <rect x="3" y="3" width="58" height="58" rx="12" fill="#2A4900" stroke="#3F6212" stroke-width="2.5"/>
+  <path d="M14 44V20L24 33L34 20V44" stroke="#F9FAF7" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M50 23C50 20.5 47.5 19 44 19C40.2 19 38 21 38 23.8C38 29.5 50 28.5 50 35.5C50 39.2 47.2 42 43.2 42C39.8 42 37.5 40.5 36.8 38.5" stroke="#B2DD7F" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="50" cy="44" r="2.6" fill="#FD6B36"/>
 </svg>
