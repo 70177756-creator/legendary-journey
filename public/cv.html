@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Muhammad Saim — Curriculum Vitae (CERN Summer Student Programme)</title>
+  <title>Muhammad Saim — Curriculum Vitae</title>
   <link rel="icon" type="image/svg+xml" href="/logo.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&amp;display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&amp;display=swap" rel="stylesheet" />
   <style>
     @page {
       size: A4 portrait;
@@ -21,31 +21,31 @@
     }
 
     body {
-      background: #0f172a;
-      color: #111827;
+      background: #F3F4F1;
+      color: #191C1B;
       font-family: 'Source Serif 4', Georgia, 'Times New Roman', serif;
-      font-size: 9.6pt;
-      line-height: 1.36;
+      font-size: 9.5pt;
+      line-height: 1.34;
       -webkit-font-smoothing: antialiased;
       padding: 68px 16px 36px;
     }
 
-    /* Screen-only toolbar */
+    /* Screen-only toolbar in Precision Olive */
     .cv-toolbar {
       position: fixed;
       top: 0;
       left: 0;
       right: 0;
-      height: 54px;
-      background: rgba(8, 11, 17, 0.92);
+      height: 56px;
+      background: rgba(249, 250, 247, 0.94);
       backdrop-filter: blur(12px);
-      border-bottom: 1px solid rgba(148, 163, 184, 0.2);
+      border-bottom: 1px solid #C4C9B7;
       display: flex;
       align-items: center;
       justify-content: space-between;
       padding: 0 22px;
       z-index: 100;
-      font-family: 'Inter', -apple-system, sans-serif;
+      font-family: 'Instrument Sans', -apple-system, sans-serif;
     }
 
     .toolbar-left,
@@ -59,37 +59,37 @@
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      padding: 7px 13px;
-      border-radius: 6px;
+      padding: 7px 14px;
+      border-radius: 999px;
       font-size: 0.82rem;
       font-weight: 600;
       text-decoration: none;
       cursor: pointer;
-      border: 1px solid rgba(148, 163, 184, 0.28);
-      background: #1e293b;
-      color: #f8fafc;
+      border: 1px solid #C4C9B7;
+      background: #FFFFFF;
+      color: #191C1B;
       transition: all 0.15s ease;
     }
 
     .tb-btn:hover {
-      border-color: #38bdf8;
-      color: #38bdf8;
+      border-color: #2A4900;
+      color: #2A4900;
     }
 
     .tb-btn-primary {
-      background: #0284c7;
-      border-color: #0284c7;
-      color: #ffffff;
+      background: #2A4900;
+      border-color: #2A4900;
+      color: #FFFFFF;
     }
 
     .tb-btn-primary:hover {
-      background: #0369a1;
-      color: #ffffff;
+      background: #3F6212;
+      color: #FFFFFF;
     }
 
     .toolbar-label {
-      color: #94a3b8;
-      font-size: 0.8rem;
+      color: #43493B;
+      font-size: 0.82rem;
       margin-left: 6px;
     }
 
@@ -100,11 +100,12 @@
       margin: 0 auto;
       background: #ffffff;
       padding: 9mm 12.5mm 8.5mm;
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+      border: 1px solid #C4C9B7;
+      box-shadow: 0 20px 50px rgba(25, 28, 27, 0.08);
     }
 
     a {
-      color: #0f172a;
+      color: #111827;
       text-decoration: none;
     }
 
@@ -117,55 +118,55 @@
       text-align: center;
       margin-bottom: 8px;
       padding-bottom: 6px;
-      border-bottom: 1.4px solid #111827;
+      border-bottom: 1.4px solid #191C1B;
     }
 
     .cv-name {
-      font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+      font-family: 'Instrument Sans', 'Helvetica Neue', Arial, sans-serif;
       font-size: 20pt;
       font-weight: 700;
       letter-spacing: 0.04em;
       text-transform: uppercase;
-      color: #090d16;
+      color: #111827;
       line-height: 1.12;
       margin-bottom: 4px;
     }
 
     .cv-subtitle {
-      font-family: 'Inter', sans-serif;
+      font-family: 'Instrument Sans', sans-serif;
       font-size: 8.8pt;
       font-weight: 600;
-      color: #1e3a8a;
+      color: #2A4900;
       letter-spacing: 0.03em;
       margin-bottom: 4px;
     }
 
     .cv-contact {
-      font-family: 'Inter', sans-serif;
-      font-size: 8.5pt;
-      color: #334155;
+      font-family: 'Instrument Sans', sans-serif;
+      font-size: 8.4pt;
+      color: #374151;
       display: flex;
       flex-wrap: wrap;
       justify-content: center;
-      gap: 6px 10px;
+      gap: 6px 9px;
     }
 
     .cv-contact span.sep {
-      color: #94a3b8;
+      color: #9ca3af;
     }
 
     /* Section Headings */
     .cv-section {
-      margin-top: 5.5px;
+      margin-top: 6px;
     }
 
     .cv-section-title {
-      font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+      font-family: 'Instrument Sans', 'Helvetica Neue', Arial, sans-serif;
       font-size: 9pt;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.08em;
-      color: #0f172a;
+      color: #111827;
       border-bottom: 1px solid #cbd5e1;
       padding-bottom: 1.5px;
       margin-bottom: 4.5px;
@@ -184,27 +185,27 @@
       display: flex;
       justify-content: space-between;
       align-items: baseline;
-      gap: 12px;
+      gap: 10px;
     }
 
     .entry-title {
       font-weight: 700;
-      font-size: 9.8pt;
-      color: #090d16;
+      font-size: 9.7pt;
+      color: #111827;
     }
 
     .entry-tech {
       font-style: italic;
       font-weight: 400;
-      font-size: 9pt;
-      color: #334155;
+      font-size: 8.9pt;
+      color: #374151;
     }
 
     .entry-right {
-      font-family: 'Inter', sans-serif;
-      font-size: 8.4pt;
+      font-family: 'Instrument Sans', sans-serif;
+      font-size: 8.3pt;
       font-weight: 600;
-      color: #334155;
+      color: #374151;
       white-space: nowrap;
     }
 
@@ -244,11 +245,10 @@
       position: absolute;
       left: 1px;
       top: 0;
-      color: #0f172a;
+      color: #111827;
       font-weight: 700;
     }
 
-    /* Compact Skills Table */
     .skills-list {
       display: flex;
       flex-direction: column;
@@ -258,10 +258,10 @@
     }
 
     .skill-row strong {
-      font-family: 'Inter', sans-serif;
+      font-family: 'Instrument Sans', sans-serif;
       font-size: 8.5pt;
       font-weight: 700;
-      color: #0f172a;
+      color: #111827;
     }
 
     @media screen and (max-width: 840px) {
@@ -292,6 +292,7 @@
         width: 210mm;
         min-height: 0;
         margin: 0;
+        border: none;
         box-shadow: none;
         padding: 9mm 12.5mm 8.5mm;
       }
@@ -303,24 +304,22 @@
   </style>
 </head>
 <body>
-  <!-- Screen Action Bar -->
   <nav class="cv-toolbar" aria-label="CV Actions">
     <div class="toolbar-left">
       <a href="/" class="tb-btn">← Portfolio</a>
-      <span class="toolbar-label">International 1-Page A4 Technical CV (CERN Standard)</span>
+      <span class="toolbar-label">Muhammad Saim — Curriculum Vitae</span>
     </div>
     <div class="toolbar-right">
-      <a href="/Muhammad_Saim_CERN_CV.tex" download="Muhammad_Saim_CERN_CV.tex" class="tb-btn">LaTeX (.tex)</a>
-      <button type="button" onclick="window.print()" class="tb-btn">Print A4</button>
-      <a href="/Muhammad_Saim_CERN_CV.pdf" download="Muhammad_Saim_CERN_CV.pdf" class="tb-btn tb-btn-primary">↓ Download PDF</a>
+      <a href="/Muhammad_Saim_CV.tex" download="Muhammad_Saim_CV.tex" class="tb-btn">LaTeX (.tex)</a>
+      <button type="button" onclick="window.print()" class="tb-btn">Print</button>
+      <a href="/Muhammad_Saim_CV.pdf" download="Muhammad_Saim_CV.pdf" class="tb-btn tb-btn-primary">↓ Download CV</a>
     </div>
   </nav>
 
-  <!-- 1-Page A4 CV Sheet -->
   <article class="sheet">
     <header class="cv-header">
       <h1 class="cv-name">Muhammad Saim</h1>
-      <div class="cv-subtitle">Robotics, Embedded Systems &amp; Artificial Intelligence Engineering Undergraduate</div>
+      <div class="cv-subtitle">Robotics, Embedded Systems &amp; Artificial Intelligence Engineer</div>
       <div class="cv-contact">
         <span>Lahore, Pakistan</span>
         <span class="sep">|</span>
@@ -334,7 +333,6 @@
       </div>
     </header>
 
-    <!-- EDUCATION -->
     <section class="cv-section">
       <h2 class="cv-section-title">Education</h2>
       <div class="entry">
@@ -343,17 +341,16 @@
           <div class="entry-right">Oct 2024 – Jun 2028 (Expected)</div>
         </div>
         <div class="entry-subhead">
-          <span>BS in Robotics and Artificial Intelligence (136 Credits; Completing 6th Semester / 3rd Year by Jun 2027)</span>
+          <span>Bachelor of Science in Robotics and Artificial Intelligence (136 Credit Hours)</span>
           <span>Lahore, Pakistan</span>
         </div>
         <ul class="bullets">
-          <li><strong>CGPA: 3.87 / 4.00</strong> (through 5th Semester) &nbsp;|&nbsp; <strong>Academic Distinctions:</strong> 100% Full Merit Scholarship Recipient; Dean’s Honor List.</li>
+          <li><strong>CGPA: 3.87 / 4.00</strong> (5th Semester) &nbsp;|&nbsp; <strong>Honors:</strong> 100% Full Merit Scholarship Recipient; Dean’s Honor List.</li>
           <li><strong>Relevant Coursework:</strong> Robot Kinematics &amp; Dynamics, Control Systems, Object-Oriented Programming &amp; Data Structures (C++), Embedded Systems, Digital Logic Design (Verilog), Artificial Intelligence, Computer Vision, Linear Algebra &amp; Differential Equations.</li>
         </ul>
       </div>
     </section>
 
-    <!-- TECHNICAL SKILLS -->
     <section class="cv-section">
       <h2 class="cv-section-title">Technical Skills</h2>
       <div class="skills-list">
@@ -364,7 +361,6 @@
       </div>
     </section>
 
-    <!-- ENGINEERING & ROBOTICS PROJECTS -->
     <section class="cv-section">
       <h2 class="cv-section-title">Engineering &amp; Robotics Projects</h2>
 
@@ -449,7 +445,6 @@
       </div>
     </section>
 
-    <!-- TEACHING & MENTORSHIP -->
     <section class="cv-section">
       <h2 class="cv-section-title">Teaching &amp; Mentorship</h2>
       <div class="entry">
@@ -463,7 +458,6 @@
       </div>
     </section>
 
-    <!-- CERTIFICATIONS & ADDITIONAL INFORMATION -->
     <section class="cv-section">
       <h2 class="cv-section-title">Certifications &amp; Languages</h2>
       <div class="skills-list">
@@ -472,22 +466,5 @@
       </div>
     </section>
   </article>
-
-  <script>
-    // Automatically display custom domain in header once deployed on a live domain
-    (function () {
-      var host = window.location.hostname;
-      if (host && host !== 'localhost' && host !== '127.0.0.1') {
-        var link = document.getElementById('liveDomainLink');
-        var sep = document.getElementById('domainSep');
-        if (link && sep) {
-          link.textContent = host;
-          link.href = window.location.origin;
-          link.style.display = 'inline';
-          sep.style.display = 'inline';
-        }
-      }
-    })();
-  </script>
 </body>
 </html>
