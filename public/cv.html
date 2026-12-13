@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhammad Saim — Curriculum Vitae (CERN Summer Student Programme)</title>
+  <link rel="icon" type="image/svg+xml" href="/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&amp;display=swap" rel="stylesheet" />
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: #0f172a;
+      color: #111827;
+      font-family: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+      font-size: 9.6pt;
+      line-height: 1.36;
+      -webkit-font-smoothing: antialiased;
+      padding: 68px 16px 36px;
+    }
+
+    /* Screen-only toolbar */
+    .cv-toolbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 54px;
+      background: rgba(8, 11, 17, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(148, 163, 184, 0.2);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 22px;
+      z-index: 100;
+      font-family: 'Inter', -apple-system, sans-serif;
+    }
+
+    .toolbar-left,
+    .toolbar-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .tb-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 13px;
+      border-radius: 6px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid rgba(148, 163, 184, 0.28);
+      background: #1e293b;
+      color: #f8fafc;
+      transition: all 0.15s ease;
+    }
+
+    .tb-btn:hover {
+      border-color: #38bdf8;
+      color: #38bdf8;
+    }
+
+    .tb-btn-primary {
+      background: #0284c7;
+      border-color: #0284c7;
+      color: #ffffff;
+    }
+
+    .tb-btn-primary:hover {
+      background: #0369a1;
+      color: #ffffff;
+    }
+
+    .toolbar-label {
+      color: #94a3b8;
+      font-size: 0.8rem;
+      margin-left: 6px;
+    }
+
+    /* A4 Sheet */
+    .sheet {
+      width: 210mm;
+      min-height: 296mm;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 9mm 12.5mm 8.5mm;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+    }
+
+    a {
+      color: #0f172a;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* Header */
+    .cv-header {
+      text-align: center;
+      margin-bottom: 8px;
+      padding-bottom: 6px;
+      border-bottom: 1.4px solid #111827;
+    }
+
+    .cv-name {
+      font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+      font-size: 20pt;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: #090d16;
+      line-height: 1.12;
+      margin-bottom: 4px;
+    }
+
+    .cv-subtitle {
+      font-family: 'Inter', sans-serif;
+      font-size: 8.8pt;
+      font-weight: 600;
+      color: #1e3a8a;
+      letter-spacing: 0.03em;
+      margin-bottom: 4px;
+    }
+
+    .cv-contact {
+      font-family: 'Inter', sans-serif;
+      font-size: 8.5pt;
+      color: #334155;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 6px 10px;
+    }
+
+    .cv-contact span.sep {
+      color: #94a3b8;
+    }
+
+    /* Section Headings */
+    .cv-section {
+      margin-top: 5.5px;
+    }
+
+    .cv-section-title {
+      font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+      font-size: 9pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #0f172a;
+      border-bottom: 1px solid #cbd5e1;
+      padding-bottom: 1.5px;
+      margin-bottom: 4.5px;
+    }
+
+    /* Entries */
+    .entry {
+      margin-bottom: 4.5px;
+    }
+
+    .entry:last-child {
+      margin-bottom: 0;
+    }
+
+    .entry-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+    }
+
+    .entry-title {
+      font-weight: 700;
+      font-size: 9.8pt;
+      color: #090d16;
+    }
+
+    .entry-tech {
+      font-style: italic;
+      font-weight: 400;
+      font-size: 9pt;
+      color: #334155;
+    }
+
+    .entry-right {
+      font-family: 'Inter', sans-serif;
+      font-size: 8.4pt;
+      font-weight: 600;
+      color: #334155;
+      white-space: nowrap;
+    }
+
+    .entry-subhead {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+      font-style: italic;
+      font-size: 9pt;
+      color: #1f2937;
+      margin-top: 1px;
+      margin-bottom: 2px;
+    }
+
+    .entry-subhead span:last-child {
+      white-space: nowrap;
+    }
+
+    ul.bullets {
+      list-style: none;
+      margin-top: 2px;
+    }
+
+    ul.bullets li {
+      position: relative;
+      padding-left: 11px;
+      margin-bottom: 1.5px;
+      font-size: 9pt;
+      line-height: 1.32;
+      color: #1f2937;
+      text-align: justify;
+    }
+
+    ul.bullets li::before {
+      content: "•";
+      position: absolute;
+      left: 1px;
+      top: 0;
+      color: #0f172a;
+      font-weight: 700;
+    }
+
+    /* Compact Skills Table */
+    .skills-list {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      font-size: 9pt;
+      line-height: 1.32;
+    }
+
+    .skill-row strong {
+      font-family: 'Inter', sans-serif;
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #0f172a;
+    }
+
+    @media screen and (max-width: 840px) {
+      .sheet {
+        width: 100%;
+        min-height: auto;
+        padding: 20px 18px;
+      }
+      .entry-head,
+      .entry-subhead {
+        flex-direction: column;
+        gap: 2px;
+      }
+      .toolbar-label {
+        display: none;
+      }
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        padding: 0;
+      }
+      .cv-toolbar {
+        display: none !important;
+      }
+      .sheet {
+        width: 210mm;
+        min-height: 0;
+        margin: 0;
+        box-shadow: none;
+        padding: 9mm 12.5mm 8.5mm;
+      }
+      a {
+        color: #000000;
+        text-decoration: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Screen Action Bar -->
+  <nav class="cv-toolbar" aria-label="CV Actions">
+    <div class="toolbar-left">
+      <a href="/" class="tb-btn">← Portfolio</a>
+      <span class="toolbar-label">International 1-Page A4 Technical CV (CERN Standard)</span>
+    </div>
+    <div class="toolbar-right">
+      <a href="/Muhammad_Saim_CERN_CV.tex" download="Muhammad_Saim_CERN_CV.tex" class="tb-btn">LaTeX (.tex)</a>
+      <button type="button" onclick="window.print()" class="tb-btn">Print A4</button>
+      <a href="/Muhammad_Saim_CERN_CV.pdf" download="Muhammad_Saim_CERN_CV.pdf" class="tb-btn tb-btn-primary">↓ Download PDF</a>
+    </div>
+  </nav>
+
+  <!-- 1-Page A4 CV Sheet -->
+  <article class="sheet">
+    <header class="cv-header">
+      <h1 class="cv-name">Muhammad Saim</h1>
+      <div class="cv-subtitle">Robotics, Embedded Systems &amp; Artificial Intelligence Engineering Undergraduate</div>
+      <div class="cv-contact">
+        <span>Lahore, Pakistan</span>
+        <span class="sep">|</span>
+        <a href="tel:+923288537102">+92 328 8537102</a>
+        <span class="sep">|</span>
+        <a href="mailto:saimsandhu132@gmail.com">saimsandhu132@gmail.com</a>
+        <span class="sep">|</span>
+        <a href="https://github.com/70177756-creator" target="_blank" rel="noopener noreferrer">github.com/70177756-creator</a>
+        <span class="sep" id="domainSep" style="display:none;">|</span>
+        <a href="/" id="liveDomainLink" style="display:none;"></a>
+      </div>
+    </header>
+
+    <!-- EDUCATION -->
+    <section class="cv-section">
+      <h2 class="cv-section-title">Education</h2>
+      <div class="entry">
+        <div class="entry-head">
+          <div class="entry-title">The University of Lahore (UOL)</div>
+          <div class="entry-right">Oct 2024 – Jun 2028 (Expected)</div>
+        </div>
+        <div class="entry-subhead">
+          <span>BS in Robotics and Artificial Intelligence (136 Credits; Completing 6th Semester / 3rd Year by Jun 2027)</span>
+          <span>Lahore, Pakistan</span>
+        </div>
+        <ul class="bullets">
+          <li><strong>CGPA: 3.87 / 4.00</strong> (through 5th Semester) &nbsp;|&nbsp; <strong>Academic Distinctions:</strong> 100% Full Merit Scholarship Recipient; Dean’s Honor List.</li>
+          <li><strong>Relevant Coursework:</strong> Robot Kinematics &amp; Dynamics, Control Systems, Object-Oriented Programming &amp; Data Structures (C++), Embedded Systems, Digital Logic Design (Verilog), Artificial Intelligence, Computer Vision, Linear Algebra &amp; Differential Equations.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- TECHNICAL SKILLS -->
+    <section class="cv-section">
+      <h2 class="cv-section-title">Technical Skills</h2>
+      <div class="skills-list">
+        <div class="skill-row"><strong>Programming &amp; Computing:</strong> C++ (OOP, STL, Data Structures), Python (NumPy, Pandas, FastAPI, Matplotlib, Scikit-learn, spaCy), MATLAB &amp; Simulink, Verilog HDL, JavaScript (Node.js), SQL (PostgreSQL), Linux (Ubuntu), Git &amp; GitHub.</div>
+        <div class="skill-row"><strong>Robotics &amp; Control:</strong> ROS 2 (Humble), Gazebo Simulation, URDF &amp; Xacro, Forward &amp; Inverse Kinematics, Multi-DOF Robot Dynamics, State-Space &amp; Transient Control Analysis.</div>
+        <div class="skill-row"><strong>Embedded Hardware, CAD &amp; EDA:</strong> ESP32 / ESP32-S3-CAM, Arduino, PCA9685 16-Channel I2C PWM, MPU-6050 IMU, ESP-NOW, SolidWorks (3D Mechanical Assembly), Autodesk Fusion 360, KiCad (Schematic Capture &amp; PCB Layout).</div>
+        <div class="skill-row"><strong>Machine Learning &amp; Data Systems:</strong> Convolutional Neural Networks (CNNs), Image Processing, Dimensionality Reduction (PCA, LDA), Natural Language Processing (NER, TF-IDF), Streamlit, Exploratory Data Analysis.</div>
+      </div>
+    </section>
+
+    <!-- ENGINEERING & ROBOTICS PROJECTS -->
+    <section class="cv-section">
+      <h2 class="cv-section-title">Engineering &amp; Robotics Projects</h2>
+
+      <div class="entry">
+        <div class="entry-head">
+          <div>
+            <span class="entry-title">12-DOF 3D-Printed Quadruped Robot</span>
+            <span class="entry-tech"> | SolidWorks, MATLAB, C++, ESP32-S3, PCA9685, MPU-6050</span>
+          </div>
+          <div class="entry-right">Flagship Build</div>
+        </div>
+        <ul class="bullets">
+          <li>Designed a custom 3D-printed 12-DOF mechanical chassis and 3-joint leg linkages in SolidWorks, driving 12 high-torque MG996R servo actuators via a 16-channel PCA9685 I2C PWM driver and a regulated 3S (11.1V) LiPo buck converter stage.</li>
+          <li>Formulated multi-axis forward and inverse kinematics in MATLAB and developed embedded C++ control firmware on ESP32-S3-CAM integrating MPU-6050 IMU stabilization, servo pulse calibration, onboard Wi-Fi AP web control, and Firebase real-time telemetry.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <div>
+            <span class="entry-title">The Phantom Arm — 3-DOF Gesture Manipulator</span>
+            <span class="entry-tech"> | C++, ESP32, Arduino, MPU-6050, ESP-NOW</span>
+          </div>
+          <div class="entry-right">Mechatronics</div>
+        </div>
+        <ul class="bullets">
+          <li>Engineered a 3-DOF articulated servo robotic arm teleoperated in real time via wearable inertial gesture tracking, mapping MPU-6050 orientation vectors into smooth multi-axis joint trajectories over low-latency wireless ESP-NOW communication.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <div>
+            <span class="entry-title">ROS 2 Humble Nodes &amp; 2-DOF Suspension Control</span>
+            <span class="entry-tech"> | ROS 2, Ubuntu, Gazebo, MATLAB/Simulink</span>
+          </div>
+          <div class="entry-right">Robotics &amp; Control</div>
+        </div>
+        <ul class="bullets">
+          <li>Developed modular ROS 2 Humble publisher/subscriber nodes, parameterized URDF/Xacro robot descriptions, and Gazebo kinematic simulation workflows in a native Ubuntu Linux environment.</li>
+          <li>Modeled a 2-DOF quarter-car suspension dynamical system in MATLAB &amp; Simulink to evaluate road-disturbance rejection, damping ratios, and transient state-space stability.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <div>
+            <span class="entry-title">Deep Learning Vision, NLP &amp; Interactive Analytics Suite</span>
+            <span class="entry-tech"> | Python, CNNs, spaCy, Pandas, Streamlit</span>
+          </div>
+          <div class="entry-right">Applied AI</div>
+        </div>
+        <ul class="bullets">
+          <li>Trained Convolutional Neural Networks (CNNs) for MNIST image classification, implemented NLP entity-extraction and TF-IDF text pipelines in spaCy, and built an interactive Grand Slam statistical analytics dashboard in Streamlit.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <div>
+            <span class="entry-title">Full-Stack Court Reservation Web Platform</span>
+            <span class="entry-tech"> | Node.js, JavaScript, Neon PostgreSQL, Vercel</span>
+          </div>
+          <div class="entry-right">Software Engineering</div>
+        </div>
+        <ul class="bullets">
+          <li>Built and deployed a responsive full-stack reservation platform featuring conflict-free time-slot scheduling, automated session timers, user email workflows, and cloud PostgreSQL persistence hosted on Vercel.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <div>
+            <span class="entry-title">Dual-Polarity Bench Power Supply &amp; Instrumentation</span>
+            <span class="entry-tech"> | KiCad, Analog Electronics, Verilog HDL</span>
+          </div>
+          <div class="entry-right">Hardware &amp; EDA</div>
+        </div>
+        <ul class="bullets">
+          <li>Designed schematic and custom PCB layouts in KiCad to assemble an adjustable dual-polarity (±V) regulated DC bench power supply for robotics prototyping, alongside an automated dual-axis Solar Tracker and Verilog digital logic modules.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- TEACHING & MENTORSHIP -->
+    <section class="cv-section">
+      <h2 class="cv-section-title">Teaching &amp; Mentorship</h2>
+      <div class="entry">
+        <div class="entry-head">
+          <div class="entry-title">Independent STEM Tutor (Mugen Tutoring Initiative)</div>
+          <div class="entry-right">Lahore, Pakistan</div>
+        </div>
+        <ul class="bullets">
+          <li>Instructed secondary and pre-university students (Cambridge O/A Levels and FSc) in Mathematics, Physics, and Computer Science, focusing on analytical problem-solving, calculus/mechanics foundations, and structured programming.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS & ADDITIONAL INFORMATION -->
+    <section class="cv-section">
+      <h2 class="cv-section-title">Certifications &amp; Languages</h2>
+      <div class="skills-list">
+        <div class="skill-row"><strong>Certification:</strong> C++ Programming Specialization — Coursera (Programming Fundamentals, Object-Oriented Programming, and Data Structures).</div>
+        <div class="skill-row"><strong>Languages:</strong> English (Fluent — Academic &amp; Technical Medium of Instruction), Urdu (Native).</div>
+      </div>
+    </section>
+  </article>
+
+  <script>
+    // Automatically display custom domain in header once deployed on a live domain
+    (function () {
+      var host = window.location.hostname;
+      if (host && host !== 'localhost' && host !== '127.0.0.1') {
+        var link = document.getElementById('liveDomainLink');
+        var sep = document.getElementById('domainSep');
+        if (link && sep) {
+          link.textContent = host;
+          link.href = window.location.origin;
+          link.style.display = 'inline';
+          sep.style.display = 'inline';
+        }
+      }
+    })();
+  </script>
+</body>
+</html>

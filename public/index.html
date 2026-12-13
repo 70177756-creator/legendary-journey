@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhammad Saim | Robotics, Embedded Systems &amp; AI Engineer</title>
+  <meta name="description" content="Engineering portfolio and international CV of Muhammad Saim — BS Robotics &amp; AI student (3.87/4.00 CGPA, 100% Merit Scholar) building 12-DOF quadruped robotics, ROS 2 systems, embedded hardware, and applied AI." />
+  <link rel="icon" type="image/svg+xml" href="/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="ambient-glow"></div>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <img src="/logo.svg" alt="Muhammad Saim Logo" />
+        <div class="brand-text">
+          <span class="brand-name">Muhammad Saim</span>
+          <span class="brand-tag mono">ROBOTICS &amp; AI // LHR</span>
+        </div>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Tech Stack</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="/cv.html">Online CV</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle color theme" title="Switch Light/Dark Theme">
+          <span id="themeIcon">☀</span>
+        </button>
+        <a href="/cv.html" class="btn btn-outline btn-hide-mobile">Web CV</a>
+        <a href="/Muhammad_Saim_CERN_CV.pdf" download="Muhammad_Saim_CERN_CV.pdf" class="btn btn-primary">Download CV</a>
+        <button class="icon-btn mobile-toggle" id="mobileMenuBtn" type="button" aria-label="Toggle Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="status-pill mono">
+            <span class="status-dot"></span>
+            <span>BS ROBOTICS &amp; AI • COMPLETING 6TH SEM (3RD YEAR) BY JUNE 2027</span>
+          </div>
+          <h1>
+            Engineering Physical <span class="gradient-text">Robots, Control Systems</span> &amp; Intelligent Software.
+          </h1>
+          <p class="hero-subtitle">
+            I’m <strong>Muhammad Saim</strong>, a <strong>100% Merit Scholarship</strong> undergraduate in Robotics &amp; Artificial Intelligence at The University of Lahore (<strong>3.87 / 4.00 CGPA</strong>). I design mechanical assemblies in SolidWorks, model kinematics in MATLAB/Simulink, write low-level C++ firmware on ESP32 &amp; Ubuntu/ROS 2, and deploy applied AI systems.
+          </p>
+
+          <div class="hero-ctas">
+            <a href="/Muhammad_Saim_CERN_CV.pdf" download="Muhammad_Saim_CERN_CV.pdf" class="btn btn-primary">
+              ↓ Download 1-Page CERN CV (PDF)
+            </a>
+            <a href="/cv.html" class="btn btn-outline">
+              View Printable International CV →
+            </a>
+            <a href="https://github.com/70177756-creator" target="_blank" rel="noopener noreferrer" class="btn btn-outline mono">
+              GitHub ↗
+            </a>
+          </div>
+
+          <div class="metrics-bar">
+            <div class="metric-item">
+              <div class="metric-value mono">3.87 / 4.00</div>
+              <div class="metric-label">CGPA • Dean’s Honor List</div>
+            </div>
+            <div class="metric-item">
+              <div class="metric-value mono">100%</div>
+              <div class="metric-label">Full Merit Scholarship</div>
+            </div>
+            <div class="metric-item">
+              <div class="metric-value mono">12-DOF</div>
+              <div class="metric-label">3D-Printed Quadruped Build</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hardware & Control Architecture Console -->
+        <aside class="telemetry-card" aria-label="Flagship Robotics Architecture">
+          <div class="telemetry-header">
+            <div class="window-dots">
+              <span class="dot-r"></span>
+              <span class="dot-y"></span>
+              <span class="dot-g"></span>
+            </div>
+            <span class="telemetry-title mono">quadruped_control_stack.sys</span>
+          </div>
+
+          <div class="arch-diagram">
+            <div class="arch-node">
+              <div class="arch-node-left">
+                <span class="mono">01</span>
+                <div>
+                  <strong>Mechanical CAD &amp; Fabrication</strong>
+                  <div style="font-size:0.76rem;color:var(--text-muted)">3D-printed 12-DOF chassis &amp; leg linkages</div>
+                </div>
+              </div>
+              <span class="node-tag mono">SolidWorks</span>
+            </div>
+
+            <div class="arch-node">
+              <div class="arch-node-left">
+                <span class="mono">02</span>
+                <div>
+                  <strong>Kinematics &amp; Gait Modeling</strong>
+                  <div style="font-size:0.76rem;color:var(--text-muted)">Multi-axis Forward &amp; Inverse Kinematics</div>
+                </div>
+              </div>
+              <span class="node-tag mono">MATLAB</span>
+            </div>
+
+            <div class="arch-node">
+              <div class="arch-node-left">
+                <span class="mono">03</span>
+                <div>
+                  <strong>Embedded Compute &amp; Vision</strong>
+                  <div style="font-size:0.76rem;color:var(--text-muted)">Wi-Fi AP control UI &amp; Firebase telemetry</div>
+                </div>
+              </div>
+              <span class="node-tag mono">ESP32-S3-CAM</span>
+            </div>
+
+            <div class="arch-node">
+              <div class="arch-node-left">
+                <span class="mono">04</span>
+                <div>
+                  <strong>State Estimation &amp; Actuation</strong>
+                  <div style="font-size:0.76rem;color:var(--text-muted)">MPU-6050 IMU + PCA9685 16-ch PWM + 3S Buck</div>
+                </div>
+              </div>
+              <span class="node-tag mono">C++ / I2C</span>
+            </div>
+          </div>
+
+          <div class="telemetry-footer mono">
+            <span>OS: Ubuntu Linux / ROS 2 Humble</span>
+            <span>LOC: Lahore, PK</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Engineering Projects Section -->
+    <section id="projects">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-eyebrow mono">// 01. Hardware &amp; Software Builds</div>
+            <h2 class="section-title">Selected Engineering Projects</h2>
+            <p class="section-desc">
+              Physical robotic mechanisms, control-system simulations, analog power hardware, and deployed software systems built from the ground up.
+            </p>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Filter projects">
+            <button class="filter-btn active" data-filter="all" type="button">All Builds</button>
+            <button class="filter-btn" data-filter="robotics" type="button">Robotics &amp; Control</button>
+            <button class="filter-btn" data-filter="embedded" type="button">Embedded &amp; Hardware</button>
+            <button class="filter-btn" data-filter="software" type="button">AI &amp; Full-Stack</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- 1. Quadruped Robot Dog -->
+          <article class="project-card featured" data-category="robotics embedded">
+            <div>
+              <div class="project-top">
+                <span class="project-category mono">Robotics • Mechatronics • Embedded C++</span>
+                <span class="project-badge mono">Flagship Hardware Build</span>
+              </div>
+              <h3>12-DOF 3D-Printed Quadruped Robot Dog</h3>
+              <p class="project-summary">
+                Custom-designed four-legged walking robot integrating 3D-printed structural linkages, analytical inverse kinematics, IMU attitude feedback, and wireless onboard web control.
+              </p>
+              <ul class="project-bullets">
+                <li>Designed the full 3D-printed mechanical assembly and 3-joint-per-leg kinematic geometry in <strong>SolidWorks</strong>, driving 12 high-torque MG996R servos through a 16-channel <strong>PCA9685</strong> I2C PWM driver and regulated 3S (11.1V) LiPo buck power stage.</li>
+                <li>Formulated leg <strong>Forward and Inverse Kinematics in MATLAB</strong> and implemented real-time embedded firmware on <strong>ESP32-S3 / ESP32-S3-CAM</strong> featuring <strong>MPU-6050 IMU</strong> balance sensing,servo pulse calibration, local Wi-Fi AP web control, and <strong>Firebase Realtime Database</strong> telemetry.</li>
+              </ul>
+            </div>
+            <div class="tag-list mono">
+              <span class="tech-tag">SolidWorks</span>
+              <span class="tech-tag">MATLAB IK</span>
+              <span class="tech-tag">C++</span>
+              <span class="tech-tag">ESP32-S3-CAM</span>
+              <span class="tech-tag">PCA9685 PWM</span>
+              <span class="tech-tag">MPU-6050 IMU</span>
+              <span class="tech-tag">Firebase</span>
+            </div>
+          </article>
+
+          <!-- 2. The Phantom Arm -->
+          <article class="project-card" data-category="robotics embedded">
+            <div>
+              <div class="project-top">
+                <span class="project-category mono">Mechatronics • Wireless Control</span>
+              </div>
+              <h3>The Phantom Arm — 3-DOF Gesture-Controlled Manipulator</h3>
+              <p class="project-summary">
+                Articulated 3-DOF robotic manipulator actuated in real time by human hand-motion tracking over low-latency embedded wireless communication.
+              </p>
+              <ul class="project-bullets">
+                <li>Interfaced an <strong>MPU-6050</strong> inertial sensor with <strong>ESP32 / Arduino</strong> microcontrollers to capture roll/pitch spatial orientation and map trajectories to 3-axis servo joint angles.</li>
+                <li>Implemented filtered motion smoothing and low-latency <strong>ESP-NOW</strong> peer-to-peer packet transmission for responsive teleoperation.</li>
+              </ul>
+            </div>
+            <div class="tag-list mono">
+              <span class="tech-tag">ESP32</span>
+              <span class="tech-tag">Arduino</span>
+              <span class="tech-tag">C++</span>
+              <span class="tech-tag">MPU-6050</span>
+              <span class="tech-tag">ESP-NOW</span>
+            </div>
+          </article>
+
+          <!-- 3. ROS 2 & Quarter-Car Suspension Control -->
+          <article class="project-card" data-category="robotics">
+            <div>
+              <div class="project-top">
+                <span class="project-category mono">Robotics Middleware • Dynamic Modeling</span>
+              </div>
+              <h3>ROS 2 Humble Simulation &amp; 2-DOF Suspension Control</h3>
+              <p class="project-summary">
+                Modular Linux robotics middleware nodes and dynamical state-space control simulation for mechanical disturbance analysis.
+              </p>
+              <ul class="project-bullets">
+                <li>Built modular <strong>ROS 2 Humble</strong> publisher/subscriber packages, custom <strong>URDF/Xacro</strong> kinematic descriptions, and <strong>Gazebo</strong> simulation pipelines on dual-booted Ubuntu Linux.</li>
+                <li>Modeled a <strong>2-DOF Quarter-Car Suspension System</strong> in <strong>MATLAB &amp; Simulink</strong> to analyze transient step response, damping ratios, and vibration isolation dynamics.</li>
+              </ul>
+            </div>
+            <div class="tag-list mono">
+              <span class="tech-tag">ROS 2 Humble</span>
+              <span class="tech-tag">Gazebo</span>
+              <span class="tech-tag">URDF / Xacro</span>
+              <span class="tech-tag">Ubuntu Linux</span>
+              <span class="tech-tag">MATLAB / Simulink</span>
+            </div>
+          </article>
+
+          <!-- 4. Deep Learning, CV & Analytics -->
+          <article class="project-card" data-category="software">
+            <div>
+              <div class="project-top">
+                <span class="project-category mono">Computer Vision • NLP • Data Science</span>
+              </div>
+              <h3>Deep Learning Vision, NLP &amp; Streamlit Analytics Suite</h3>
+              <p class="project-summary">
+                End-to-end neural classification, natural language feature extraction, and interactive statistical visualization pipelines in Python.
+              </p>
+              <ul class="project-bullets">
+                <li>Trained <strong>Convolutional Neural Networks (CNNs)</strong> for MNIST handwritten digit classification and implemented dimensionality-reduction workflows (PCA/LDA).</li>
+                <li>Developed <strong>NLP</strong> pipelines with <strong>spaCy</strong> Named Entity Recognition (NER), CountVectorizer, and TF-IDF, alongside an interactive <strong>Grand Slam Tennis Analytics Dashboard</strong> in <strong>Streamlit</strong>.</li>
+              </ul>
+            </div>
+            <div class="tag-list mono">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">CNNs</span>
+              <span class="tech-tag">spaCy NLP</span>
+              <span class="tech-tag">Pandas / NumPy</span>
+              <span class="tech-tag">Streamlit</span>
+            </div>
+          </article>
+
+          <!-- 5. Padel Court Reservation Web App -->
+          <article class="project-card" data-category="software">
+            <div>
+              <div class="project-top">
+                <span class="project-category mono">Full-Stack Web • Cloud Database</span>
+              </div>
+              <h3>Full-Stack Padel Court Reservation Platform</h3>
+              <p class="project-summary">
+                Production-deployed reservation web application featuring real-time court scheduling, session timers, and relational cloud persistence.
+              </p>
+              <ul class="project-bullets">
+                <li>Architected a responsive PC and mobile booking workflow with Node.js, user email identification, automated slot timers, and conflict-free court reservation logic.</li>
+                <li>Integrated serverless <strong>Neon PostgreSQL</strong> storage and continuous deployment via GitHub and <strong>Vercel</strong>.</li>
+              </ul>
+            </div>
+            <div class="tag-list mono">
+              <span class="tech-tag">Node.js</span>
+              <span class="tech-tag">JavaScript</span>
+              <span class="tech-tag">Neon PostgreSQL</span>
+              <span class="tech-tag">HTML / CSS</span>
+              <span class="tech-tag">Vercel</span>
+            </div>
+          </article>
+
+          <!-- 6. Dual-Polarity Power Supply & Hardware -->
+          <article class="project-card" data-category="embedded">
+            <div>
+              <div class="project-top">
+                <span class="project-category mono">Power Electronics • EDA / PCB</span>
+              </div>
+              <h3>Dual-Polarity Regulated Bench Power Supply &amp; Hardware</h3>
+              <p class="project-summary">
+                Custom analog power regulation hardware and digital/embedded instrumentation prototypes built for lab testing.
+              </p>
+              <ul class="project-bullets">
+                <li>Designed schematic and PCB layouts in <strong>KiCad</strong> and assembled an adjustable dual-polarity (±V) DC bench power supply for powering multi-rail embedded circuits and servo buses.</li>
+                <li>Built auxiliary hardware prototypes including an automated dual-sensor <strong>Solar Tracker</strong> and digital logic modules in <strong>Verilog HDL</strong>.</li>
+              </ul>
+            </div>
+            <div class="tag-list mono">
+              <span class="tech-tag">KiCad PCB</span>
+              <span class="tech-tag">Analog Electronics</span>
+              <span class="tech-tag">Verilog HDL</span>
+              <span class="tech-tag">Power Regulation</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Arsenal Section -->
+    <section id="skills">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-eyebrow mono">// 02. Core Competencies</div>
+            <h2 class="section-title">Technical Stack &amp; Tooling</h2>
+            <p class="section-desc">
+              Spanning mechanical CAD, circuit design, real-time microcontroller firmware, Linux robotics middleware, and scientific Python/C++ computing.
+            </p>
+          </div>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-panel">
+            <div class="skill-panel-header">
+              <div class="skill-icon mono">R2</div>
+              <div>
+                <h3>Robotics, Control &amp; Simulation</h3>
+              </div>
+            </div>
+            <div class="tag-list mono">
+              <span class="tech-tag">ROS 2 Humble</span>
+              <span class="tech-tag">Gazebo Simulation</span>
+              <span class="tech-tag">URDF &amp; Xacro</span>
+              <span class="tech-tag">Forward &amp; Inverse Kinematics</span>
+              <span class="tech-tag">Robot Dynamics</span>
+              <span class="tech-tag">MATLAB &amp; Simulink</span>
+              <span class="tech-tag">State-Space Control</span>
+            </div>
+          </div>
+
+          <div class="skill-panel">
+            <div class="skill-panel-header">
+              <div class="skill-icon mono">C+</div>
+              <div>
+                <h3>Programming &amp; Linux Computing</h3>
+              </div>
+            </div>
+            <div class="tag-list mono">
+              <span class="tech-tag">C++ (OOP, STL, Data Structures)</span>
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Ubuntu Linux</span>
+              <span class="tech-tag">Verilog HDL</span>
+              <span class="tech-tag">FastAPI</span>
+              <span class="tech-tag">JavaScript / Node.js</span>
+              <span class="tech-tag">PostgreSQL</span>
+              <span class="tech-tag">Git &amp; GitHub</span>
+            </div>
+          </div>
+
+          <div class="skill-panel">
+            <div class="skill-panel-header">
+              <div class="skill-icon mono">HW</div>
+              <div>
+                <h3>Embedded Systems, CAD &amp; PCB Design</h3>
+              </div>
+            </div>
+            <div class="tag-list mono">
+              <span class="tech-tag">ESP32 / ESP32-S3-CAM</span>
+              <span class="tech-tag">Arduino</span>
+              <span class="tech-tag">PCA9685 I2C PWM</span>
+              <span class="tech-tag">MPU-6050 IMU</span>
+              <span class="tech-tag">ESP-NOW</span>
+              <span class="tech-tag">SolidWorks</span>
+              <span class="tech-tag">Fusion 360</span>
+              <span class="tech-tag">KiCad PCB Layout</span>
+            </div>
+          </div>
+
+          <div class="skill-panel">
+            <div class="skill-panel-header">
+              <div class="skill-icon mono">AI</div>
+              <div>
+                <h3>Machine Learning, Vision &amp; Data</h3>
+              </div>
+            </div>
+            <div class="tag-list mono">
+              <span class="tech-tag">Convolutional Neural Networks (CNNs)</span>
+              <span class="tech-tag">Image Processing</span>
+              <span class="tech-tag">PCA &amp; LDA</span>
+              <span class="tech-tag">spaCy (NER, TF-IDF)</span>
+              <span class="tech-tag">NumPy &amp; Pandas</span>
+              <span class="tech-tag">Matplotlib</span>
+              <span class="tech-tag">Streamlit</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Credentials Section -->
+    <section id="education">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-eyebrow mono">// 03. Academic Foundation</div>
+            <h2 class="section-title">Education, Honors &amp; Mentorship</h2>
+          </div>
+        </div>
+
+        <div class="edu-grid">
+          <div class="edu-card">
+            <div class="edu-meta">
+              <span class="edu-date mono">OCT 2024 – JUN 2028 (EXPECTED)</span>
+              <span class="node-tag mono">6 Semesters Completed by Jun 2027</span>
+            </div>
+            <h3>Bachelor of Science in Robotics and Artificial Intelligence</h3>
+            <div class="edu-inst">The University of Lahore (UOL) • Lahore, Pakistan • 136 Credit Hours</div>
+
+            <div class="honor-chips">
+              <span class="honor-chip mono">CGPA: 3.87 / 4.00</span>
+              <span class="honor-chip">100% Full Merit Scholarship</span>
+              <span class="honor-chip">Dean’s Honor List</span>
+            </div>
+
+            <p style="font-size:0.9rem;color:var(--text-muted);margin-bottom:14px;">
+              Pursuing a rigorous four-year engineering curriculum integrating mechanical modeling, embedded microcontrollers, control theory, Linux robotics middleware, and machine intelligence. Currently in 5th semester and completing 6th semester (full 3rd year) prior to Summer 2027.
+            </p>
+
+            <div class="tag-list mono">
+              <span class="tech-tag">Robot Kinematics &amp; Dynamics</span>
+              <span class="tech-tag">Control Systems</span>
+              <span class="tech-tag">OOP &amp; Data Structures (C++)</span>
+              <span class="tech-tag">Embedded Systems</span>
+              <span class="tech-tag">Digital Logic (Verilog)</span>
+              <span class="tech-tag">Computer Vision &amp; AI</span>
+            </div>
+          </div>
+
+          <div class="stack-list">
+            <div class="mini-card">
+              <div class="edu-date mono" style="margin-bottom:4px;">COURSERA SPECIALIZATION</div>
+              <h4>C++ Programming Specialization</h4>
+              <p>Completed comprehensive specialization covering Programming Fundamentals, Object-Oriented Programming (OOP), memory management, and Data Structures in C++.</p>
+            </div>
+
+            <div class="mini-card">
+              <div class="edu-date mono" style="margin-bottom:4px;">STEM TEACHING &amp; MENTORSHIP</div>
+              <h4>Independent STEM Tutor (Mugen)</h4>
+              <p>Taught Mathematics, Physics, and Computer Science to secondary and pre-university students (O/A Levels, FSc), focusing on first-principles problem solving.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- International CERN CV Banner -->
+    <section id="cv-section">
+      <div class="container">
+        <div class="cv-banner">
+          <div class="cv-banner-text">
+            <div class="section-eyebrow mono">// International Technical Curriculum Vitae</div>
+            <h2>1-Page CERN &amp; International Standard CV</h2>
+            <p>
+              Formatted to strict international academic &amp; European research standards (single-page A4, ATS-parseable, zero clutter, highlighting 3rd-year / 6-semester Summer 2027 eligibility). Available as an online printable sheet, downloadable PDF, and Overleaf LaTeX source.
+            </p>
+          </div>
+          <div class="cv-banner-actions">
+            <a href="/Muhammad_Saim_CERN_CV.pdf" download="Muhammad_Saim_CERN_CV.pdf" class="btn btn-primary">↓ Download PDF</a>
+            <a href="/cv.html" class="btn btn-outline">Open Printable Web CV</a>
+            <a href="/Muhammad_Saim_CERN_CV.tex" download="Muhammad_Saim_CERN_CV.tex" class="btn btn-outline mono">LaTeX (.tex)</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-eyebrow mono">// 04. Get In Touch</div>
+            <h2 class="section-title">Research &amp; Engineering Inquiries</h2>
+            <p class="section-desc">
+              Open to Summer 2027 research internships (CERN Summer Student Programme, international robotics &amp; AI labs) and engineering collaborations.
+            </p>
+          </div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info-card">
+            <h3>Direct Coordinates</h3>
+            <p style="color:var(--text-muted);font-size:0.9rem;margin-top:6px;">
+              Reach out directly via email, phone, or GitHub.
+            </p>
+
+            <div class="contact-links">
+              <a href="mailto:saimsandhu132@gmail.com" class="contact-link-item">
+                <div>
+                  <span class="contact-link-label mono">EMAIL</span>
+                  <span class="contact-link-val">saimsandhu132@gmail.com</span>
+                </div>
+                <span class="mono" style="color:var(--accent)">↗</span>
+              </a>
+
+              <a href="tel:+923288537102" class="contact-link-item">
+                <div>
+                  <span class="contact-link-label mono">PHONE / WHATSAPP</span>
+                  <span class="contact-link-val">+92 328 8537102</span>
+                </div>
+                <span class="mono" style="color:var(--accent)">↗</span>
+              </a>
+
+              <a href="https://github.com/70177756-creator" target="_blank" rel="noopener noreferrer" class="contact-link-item">
+                <div>
+                  <span class="contact-link-label mono">GITHUB</span>
+                  <span class="contact-link-val mono">github.com/70177756-creator</span>
+                </div>
+                <span class="mono" style="color:var(--accent)">↗</span>
+              </a>
+
+              <div class="contact-link-item">
+                <div>
+                  <span class="contact-link-label mono">LOCATION</span>
+                  <span class="contact-link-val">Lahore, Pakistan</span>
+                </div>
+                <span class="mono" style="color:var(--emerald)">●</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-card">
+            <h3 style="margin-bottom:6px;">Send a Message</h3>
+            <p style="color:var(--text-muted);font-size:0.88rem;margin-bottom:18px;">
+              Submits via the Node.js serverless endpoint and prepares a direct email thread.
+            </p>
+
+            <form id="contactForm">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name">Your Name *</label>
+                  <input type="text" id="name" name="name" class="form-control" placeholder="Dr. Elena Rossi" required />
+                </div>
+                <div class="form-group">
+                  <label for="email">Your Email *</label>
+                  <input type="email" id="email" name="email" class="form-control" placeholder="elena.rossi@cern.ch" required />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="organization">Institution / Team</label>
+                <input type="text" id="organization" name="organization" class="form-control" placeholder="CERN BE-CEM / Robotics Group" />
+              </div>
+              <div class="form-group">
+                <label for="message">Message *</label>
+                <textarea id="message" name="message" class="form-control" placeholder="Hello Saim, we reviewed your quadruped robotics work and CERN CV..." required></textarea>
+              </div>
+              <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+                <button type="submit" class="btn btn-primary" id="submitBtn">Send Message →</button>
+                <a href="mailto:saimsandhu132@gmail.com?subject=CERN%20/%20Robotics%20Internship%20Inquiry" class="btn btn-outline">Open in Mail App</a>
+              </div>
+              <div id="formStatus" class="form-status" role="status"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <strong>Muhammad Saim</strong> • BS Robotics &amp; Artificial Intelligence (UOL)
+      </div>
+      <div class="mono">
+        <a href="/cv.html" style="color:var(--accent)">Web CV</a> ·
+        <a href="/Muhammad_Saim_CERN_CV.pdf" download="Muhammad_Saim_CERN_CV.pdf" style="color:var(--accent)">PDF CV</a> ·
+        <a href="https://github.com/70177756-creator" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>

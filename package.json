@@ -1,0 +1,24 @@
+{
+  "name": "muhammad-saim-portfolio-cv",
+  "version": "1.0.0",
+  "description": "Personal Robotics & AI Engineering Portfolio and International CERN CV for Muhammad Saim",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "robotics",
+    "artificial-intelligence",
+    "cern",
+    "portfolio",
+    "cv",
+    "ros2",
+    "embedded-systems"
+  ],
+  "author": "Muhammad Saim <saimsandhu132@gmail.com>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
