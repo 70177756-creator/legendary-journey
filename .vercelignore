@@ -1,0 +1,12 @@
+portfolio-kit
+verification
+*.zip
+*.docx
+/*.pdf
+/*.mp4
+/*.tex
+/*.jpeg
+.env*
+cern_application
+eth_application
+stitch_personal_portfolio_website_design
