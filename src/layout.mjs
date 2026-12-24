@@ -24,7 +24,7 @@ export function layout(path,title,description,content) {
   const person = {'@context':'https://schema.org','@type':'Person',name:'Muhammad Saim',url:domain+'/',email:'mailto:'+email,sameAs:[github],
     affiliation:{'@type':'CollegeOrUniversity',name:'The University of Lahore'},
     knowsAbout:['Software engineering','Applied AI','Robotics'],
-    subjectOf:Object.entries(projects).slice(0,6).map(([key,p])=>({'@type':'CreativeWork',name:p.name,url:domain+'/#'+key,description:p.lead||p.work[0]}))}
+    subjectOf:Object.entries(projects).slice(0,5).map(([key,p])=>({'@type':'CreativeWork',name:p.name,url:domain+'/#'+key,description:p.lead||p.work[0]}))}
   return `<!doctype html>
 <html lang="en">
 <head>

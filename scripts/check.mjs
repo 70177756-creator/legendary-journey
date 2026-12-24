@@ -77,7 +77,8 @@ async function inspectArm(p,width){
   assert(await p.locator('.inspect:focus').count())
 }
 async function studies(p,width,capture=false){
-  for(const id of ['examvision-study','paddlecourt-study','rover-study','quadruped','phantom']){
+  assert.equal(await p.locator('#paddlecourt,#paddlecourt-study,.booking,.reserve').count(),0)
+  for(const id of ['examvision-study','rover-study','quadruped','phantom']){
     const button=p.locator('#'+id+' summary')
     await button.focus()
     await p.keyboard.press('Enter')
@@ -156,13 +157,6 @@ async function home(width,height){
         await shot(p,'workflow')
       }
     }
-    await jump(p,'#paddlecourt')
-    await p.locator('.reserve').click()
-    await p.waitForTimeout(1250)
-    assert.match(await p.innerText('time'),/^59:/)
-    await shot(p,'paddlecourt-'+width)
-    await p.locator('.reserve').click()
-    assert.equal(await p.innerText('time'),'60:00')
     await jump(p,'#rover')
     await p.locator('.override').focus()
     await p.keyboard.press('Enter')
@@ -315,8 +309,6 @@ async function crossBrowser(engine){
     }
     await p.emulateMedia({reducedMotion:'reduce'})
     await studies(p,width)
-    await p.click('.reserve')
-    assert.equal((await p.innerText('.availability')).trim(),'Reserved')
     await p.click('.override')
     assert.match(await p.innerText('.scan p'),/Turn right/)
     await p.selectOption('#answer',{index:1})

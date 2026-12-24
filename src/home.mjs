@@ -70,15 +70,6 @@ const demo = `<div class="demo" hidden>
 const process = `<div class="workflow animate"><h4>From exam paper to published marks</h4>
 <ol>${workflow.map(([title,info],i)=>`<li><button hidden aria-pressed="false"><i>${i+1}</i>${title}<small>Pending</small></button><div><strong>${title}</strong> ${info}</div></li>`).join('')}</ol>
 <p hidden></p></div>`
-const court = `<div class="panel booking animate">
-<div class="mono">Sample reservation</div>
-<svg viewBox="0 0 480 205" role="img" aria-label="Top view of a padel court">
-<g stroke="currentColor" stroke-width="2" fill="none"><rect x="51" y="11" width="378" height="183" fill="currentColor" fill-opacity=".09"/><path d="M106 11v183M374 11v183M94 102h292"/><path d="M240 5v195" stroke-width="5"/><path d="M240 5v195" stroke="#0c2530" stroke-dasharray="2 4" stroke-width="3"/></g>
-<circle cx="315" cy="62" r="7" fill="#d9ff93"/><path d="M308 69l-35 26" stroke="#d9ff93" stroke-dasharray="3 5"/></svg>
-<div class="readout"><strong>Court 01</strong><span>18:00 – 19:00</span></div>
-<div class="readout"><span class="availability" role="status">Available</span><time>60:00</time></div>
-<button class="mini reserve" hidden>Reserve slot ${icon('right')}</button></div>`
-
 const rover = `<div class="panel scan animate"><div class="mono">Simulation · Synthetic LiDAR</div>
 <svg viewBox="0 0 480 284" role="img" aria-label="Top-down sensor scan with an obstacle ahead and a turn command">
 <defs><linearGradient id="fan" x2="0" y2="1"><stop stop-color="#5698ff" stop-opacity=".27"/><stop offset="1" stop-color="#5698ff" stop-opacity=".04"/></linearGradient></defs>
@@ -107,13 +98,12 @@ const work = `<section id="work" class="wrap block">
 <h2>Selected work<span>.</span></h2>
 ${chapter('examvision',1,sample,`<h4>Who decides the mark?</h4><p>${projects.examvision.work[1]}</p>${demo}<h4>Resuming a grading run</h4><p>${projects.examvision.work.slice(2).join(' ')}</p>`)}
 ${process}
-${chapter('paddlecourt',2,court,`<p>${projects.paddlecourt.work[1]} <span class="interactive-copy">Try a sample booking to see the timer start. It runs in this browser only and sends no email.</span><noscript>The sample shows an available court before a reservation starts the session timer.</noscript></p>`)}
-${chapter('rover',3,rover,`<p>${projects.rover.work[1]}</p><p class="interactive-copy">Switch the command source to compare the two directions in this simulated scan.</p><noscript>The simulated scan shows an autonomous left turn. Keyboard override would issue a right turn instead.</noscript>`)}
+${chapter('rover',2,rover,`<p>${projects.rover.work[1]}</p><p class="interactive-copy">Switch the command source to compare the two directions in this simulated scan.</p><noscript>The simulated scan shows an autonomous left turn. Keyboard override would issue a right turn instead.</noscript>`)}
 <div class="index reveal"><h3>More projects</h3>
 ${['quadruped','phantom','tennis'].map((key,i)=>{
   const p=projects[key]
   const content=key==='tennis'?`<div>${p.work.join(' ')}${links(p)}</div>`:study(key,true)
-  return `<details id="${key}"><summary><small>0${i+4}</small>${p.name}<span>${p.tools}</span>${icon('plus')}</summary>${content}</details>`
+  return `<details id="${key}"><summary><small>0${i+3}</small>${p.name}<span>${p.tools}</span>${icon('plus')}</summary>${content}</details>`
 }).join('')}</div></section>`
 
 const about = `<section id="about" class="block"><div class="wrap">

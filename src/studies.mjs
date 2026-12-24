@@ -11,13 +11,6 @@ const cases = {
     scope:'I used synthetic papers and mock model responses to check edited answers, repeated grading requests and saved progress after a database reload. These checks exercise the workflow. They don’t measure accuracy on real student handwriting.',
     image:['examvision-review.png',832,493,'ExamVision question review showing two satisfied criteria and one missing formula.','Question review in ExamVision, rendered locally with a synthetic answer and mock grading data.']
   },
-  paddlecourt:{
-    title:'From available slot to active session',
-    flow:[['Court & time','Check availability'],['Reservation','Store in PostgreSQL'],['Confirmation','Notify by email'],['Session','Track time left']],
-    challenge:'A player checks availability before booking. Once play starts, the same player needs to see how much time remains.',
-    design:'I used Node.js to handle reservations and PostgreSQL to store the booking record. Email gives the player a confirmation they can refer to away from the court. The timer shows the remaining time during play.',
-    scope:'The sample below the court diagram reserves a fictional slot, starts a countdown and lets you reset it. It demonstrates the browser interaction only. It doesn’t test concurrent bookings or email delivery.'
-  },
   rover:{
     title:'Which command reaches the rover?',
     flow:[['Synthetic LiDAR','Obstacle readings'],['Avoidance logic','Autonomous turn'],['Command choice','Keyboard override'],['Rover model','Velocity command']],

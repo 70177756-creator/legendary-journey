@@ -25,7 +25,7 @@ export function documentPage(cv){
     <p><strong>Selected coursework${cv?' (A grades)':''}</strong> — ${courses.slice(0,cv?7:3).join(', ')}.</p></section>
     ${cv?'<section><h2>Research interests</h2><p>I study how people can supervise automated systems, from reviewing the evidence behind an AI-generated grade to taking manual control of a mobile robot.</p></section>':''}
     <section><h2>${cv?'Software and AI projects':'Selected projects'}</h2>
-    ${entries(cv?['examvision','paddlecourt','tennis','analysis']:['examvision','paddlecourt','rover','phantom','tennis'])}</section>
+    ${entries(cv?['examvision','tennis','analysis']:['examvision','rover','phantom','tennis'])}</section>
     ${cv?`<section class="robotics"><h2>Robotics and control projects</h2>${entries(['rover','quadruped','phantom','suspension','power'])}</section>`:''}
     <section><h2>Technical skills</h2>
     <p><strong>Languages</strong> — TypeScript, JavaScript, Python, C++, SQL, MATLAB</p>

@@ -14,14 +14,6 @@ export const projects = {
       'I tested the workflow with synthetic answers and mock services to keep student work out of automated tests.'
     ]
   },
-  paddlecourt: {
-    name:'Paddlecourt', field:'Web application', tools:'Node.js · PostgreSQL · Vercel',
-    lead:'Players need to know when a court is free and how much time is left in a session.',
-    work:[
-      'I built and deployed a reservation platform that tracks court availability, stores bookings in PostgreSQL and times active sessions.',
-      'I added email notifications for reservations.'
-    ]
-  },
   rover: {
     name:'ROS 2 mobile rover', field:'Robotics', tools:'Python · ROS 2 Humble · URDF · Xacro',
     lead:'What happens when an operator needs to take over while the rover is avoiding an obstacle?',
