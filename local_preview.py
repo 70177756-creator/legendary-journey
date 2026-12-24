@@ -29,15 +29,13 @@ class PortfolioHandler(SimpleHTTPRequestHandler):
         if parsed.path == "/api/profile":
             data = {
                 "name": "Muhammad Saim",
-                "role": "Robotics, Embedded Systems & AI Engineering Undergraduate",
+                "role": "Software engineering, applied AI and robotics",
                 "university": "The University of Lahore (UOL)",
                 "degree": "BS in Robotics and Artificial Intelligence",
                 "cgpa": "3.87 / 4.00",
-                "semestersCompletedBySummer2027": 6,
-                "honors": ["100% Full Merit Scholarship", "Dean's Honor List"],
+                "honors": ["100% Merit Scholarship", "Dean's Honor List"],
                 "location": "Lahore, Pakistan",
                 "email": "saimsandhu132@gmail.com",
-                "phone": "+92 328 8537102",
                 "github": "https://github.com/70177756-creator",
                 "customDomain": os.environ.get("CUSTOM_DOMAIN", ""),
             }
@@ -49,7 +47,9 @@ class PortfolioHandler(SimpleHTTPRequestHandler):
             self.wfile.write(body)
             return
 
-        if parsed.path in ("/cv", "/cv/"):
+        if parsed.path in ("/resume", "/resume/"):
+            self.path = "/resume.html"
+        elif parsed.path in ("/cv", "/cv/"):
             self.path = "/cv.html"
         elif parsed.path == "/index":
             self.path = "/index.html"

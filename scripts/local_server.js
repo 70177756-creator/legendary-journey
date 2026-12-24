@@ -1,6 +1,7 @@
 const http = require('http');
 const fs = require('fs');
 const path = require('path');
+const { createGzip } = require('zlib');
 
 // Load .env variables if present (zero external dependencies)
 const envPath = path.join(__dirname, '..', '.env');
@@ -32,24 +33,35 @@ const MIME_TYPES = {
   '.svg': 'image/svg+xml',
   '.pdf': 'application/pdf',
   '.png': 'image/png',
+  '.webp': 'image/webp',
   '.jpg': 'image/jpeg',
   '.jpeg': 'image/jpeg',
   '.ico': 'image/x-icon',
-  '.tex': 'text/plain; charset=utf-8'
+  '.glb': 'model/gltf-binary',
+  '.woff2': 'font/woff2',
+  '.xml': 'application/xml',
+  '.txt': 'text/plain; charset=utf-8'
 };
 
 const server = http.createServer((req, res) => {
-  const parsedUrl = new URL(req.url, `http://${req.headers.host || 'localhost'}`);
-  let pathname = decodeURIComponent(parsedUrl.pathname);
+  let parsedUrl, pathname;
+  try {
+    parsedUrl = new URL(req.url, 'http://localhost');
+    pathname = decodeURIComponent(parsedUrl.pathname);
+    if (pathname.includes('\0')) throw Error();
+  } catch {
+    res.writeHead(400);
+    return res.end('Bad request');
+  }
 
   if (pathname === '/api/profile') return profileHandler(req, res);
   if (pathname === '/api/contact') return contactHandler(req, res);
 
   if (pathname === '/') pathname = '/index.html';
-  if (pathname === '/cv') pathname = '/cv.html';
+  if (/^\/(cv|resume)\/$/.test(pathname)) pathname = pathname.slice(0,-1);
 
   let filePath = path.normalize(path.join(PUBLIC_DIR, pathname));
-  if (!filePath.startsWith(PUBLIC_DIR)) {
+  if (!filePath.startsWith(PUBLIC_DIR + path.sep)) {
     res.writeHead(403, { 'Content-Type': 'text/plain' });
     return res.end('Forbidden');
   }
@@ -68,14 +80,21 @@ const server = http.createServer((req, res) => {
     const contentType = MIME_TYPES[ext] || 'application/octet-stream';
     const headers = { 'Content-Type': contentType };
     if (ext === '.pdf' && parsedUrl.searchParams.get('download') === '1') {
-      headers['Content-Disposition'] = 'attachment; filename="Muhammad_Saim_CERN_CV.pdf"';
+      headers['Content-Disposition'] = 'attachment; filename="' + path.basename(filePath) + '"';
     }
 
+    const compressible = ['.js', '.css', '.html', '.glb', '.svg', '.xml'].includes(ext);
+    const gzip = compressible && /\bgzip\b/.test(req.headers['accept-encoding'] || '');
+    if (compressible) headers.Vary = 'Accept-Encoding';
+    if (gzip) headers['Content-Encoding'] = 'gzip';
+    else headers['Content-Length'] = stats.size;
     res.writeHead(200, headers);
-    fs.createReadStream(filePath).pipe(res);
+    if (req.method === 'HEAD') return res.end();
+    const stream = fs.createReadStream(filePath);
+    (gzip ? stream.pipe(createGzip()) : stream).pipe(res);
   });
 });
 
-server.listen(PORT, () => {
-  console.log(`Muhammad Saim Portfolio & CERN CV running at http://localhost:${PORT}`);
+server.listen(PORT, "127.0.0.1", () => {
+  console.log(`Muhammad Saim Portfolio running at http://127.0.0.1:${PORT}`);
 });

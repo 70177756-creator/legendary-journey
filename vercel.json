@@ -1,13 +1,17 @@
 {
   "version": 2,
   "framework": null,
-  "buildCommand": null,
+  "buildCommand": "npm run build",
   "outputDirectory": "public",
   "cleanUrls": true,
   "rewrites": [
     {
       "source": "/cv",
       "destination": "/cv.html"
+    },
+    {
+      "source": "/resume",
+      "destination": "/resume.html"
     }
   ]
 }
