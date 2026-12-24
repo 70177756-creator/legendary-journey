@@ -138,15 +138,9 @@ output:not(:empty){display:block;color:#83efcf;margin-top:16px}
 .panel{align-self:center;padding:30px 38px;background:radial-gradient(ellipse at top,#17343b,transparent),#0a171e;border:1px solid #24404a;border-radius:18px;color:#7febcd}
 .panel .mono{color:inherit}
 .panel svg{width:100%;margin:24px auto}
-.readout{display:flex;justify-content:space-between;align-items:center;padding:10px 0;color:var(--body);font-size:16px}
-.readout+.readout{border-top:1px solid #ffffff24}
-.availability{display:flex;align-items:center;gap:9px;color:#7febcd}
-.availability:before{content:'';width:8px;height:8px;background:currentColor;border-radius:50%}
-time{font:20px var(--mono);color:white}
 .panel button{margin-top:12px;background:#ffffff0a;border-color:#ffffff4d}
 .panel button:hover{border-color:var(--white)}
-.reserved,.reserved .availability{color:#ffc885}
-.reserved time,.override[aria-pressed=true]{color:#ffd9a3}
+.override[aria-pressed=true]{color:#ffd9a3}
 .scan{background:radial-gradient(ellipse at top,#162c50,transparent),#0b1423;border-color:#223556;color:var(--blue)}
 .scan p{color:#acefdc;font-size:16px}
 .manual .command{transform:translateX(480px) scaleX(-1)}
@@ -189,8 +183,7 @@ footer a{gap:8px}
   .motion-on .drawing path{animation:trace 1.15s ease-out}
   @keyframes trace{from{stroke-dasharray:0 420}to{stroke-dasharray:420 0}}
   .motion-on .scan .beam{transform-origin:240px 211px;animation:sweep 4s ease-in-out infinite alternate}
-  .motion-on .booking svg{transition:color .5s}
-  .motion-on .reserved .availability,.motion-on .manual .command{animation:flash .4s}
+  .motion-on .manual .command{animation:flash .4s}
   @keyframes sweep{from{transform:rotate(-68deg)}to{transform:rotate(68deg)}}
   @keyframes enter{from{opacity:.4;transform:translateY(12px)}to{opacity:1;transform:none}}
   @keyframes flash{from{opacity:.2}to{opacity:1}}
@@ -306,7 +299,6 @@ footer a{gap:8px}
   .documents a{font-size:14px}
   .panel,.demo,.small-review{padding:16px}
   .honors{justify-content:start}
-  .readout{font-size:14px}
   footer{font-size:12px}
 }
 

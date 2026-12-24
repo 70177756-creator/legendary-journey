@@ -18,11 +18,11 @@ Open http://127.0.0.1:4173/. Stop the foreground server with Ctrl+C. If the port
 
 - Edit facts and projects in `src/projects.mjs`. The semester, repository links, tools, descriptions and grading steps live there.
 - `src/home.mjs`, `src/studies.mjs`, `src/document.mjs` and `src/layout.mjs` render the homepage, résumé, academic CV, shared navigation and metadata. The supplied grading SVG is inlined from `src/examvision-review.svg`.
-- `public/app.js` handles navigation, motion preferences and local examples. The booking timer, teacher review and rover simulation make no requests to project services.
+- `public/app.js` handles navigation, motion preferences and local examples. The teacher review and rover simulation make no requests to project services.
 - `src/arm.js` drives the supplied GLB. `src/inspection.js` handles drag, tap, keyboard inspection and temporary offsets of the four named assemblies. Open Inspect and use the arrow keys to rotate, J01 through J03 to select a joint, Reset to return or Escape to exit. A WebP copy of the supplied PNG reduces the initial transfer. The PNG remains the fallback. Touch devices fetch the renderer on interaction. Reduced motion, data saving and manual motion off keep the poster.
 - `public/styles.css` contains shared and homepage styles. Document and A4 print rules are in `public/document.css`.
 - `npm.cmd run build` generates the HTML, sitemap, robots file, local font and Three.js bundle. Keep the generated HTML in sync with its sources. No private kit files are required for a fresh build.
-- Public routes include /, /#work, /#examvision, /#paddlecourt, /#rover, /#about, /#education, /#documents, /#contact, /resume and /cv. The .html document paths also work. Both PDFs use their original public filenames.
+- Public routes include /, /#work, /#examvision, /#rover, /#about, /#education, /#documents, /#contact, /resume and /cv. The .html document paths also work. Both PDFs use their original public filenames.
 
 ## Verification
 

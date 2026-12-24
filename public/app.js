@@ -175,27 +175,6 @@ function setupWork(){
   $('.approve').onclick=()=>{outcome.textContent=`Teacher approved ${mark.value} of 3 marks.`}
   answer.onchange()
 
-  const reserve=$('.reserve')
-  const booking=$('.booking')
-  let timer, end
-  function tick(){
-    const left=Math.max(0,Math.ceil((end-Date.now())/1000))
-    $('.booking time').textContent=[Math.floor(left/60),left%60].map(n=>String(n).padStart(2,'0')).join(':')
-    if(!left)setBooking(false)
-  }
-  function setBooking(booked){
-    clearInterval(timer)
-    booking.classList.toggle('reserved',booked)
-    $('.availability').textContent=booked?'Reserved':'Available'
-    reserve.textContent=booked?'Reset sample':'Reserve slot'
-    if(booked){
-      end=Date.now()+3600000
-      timer=setInterval(tick,1000)
-    }else $('.booking time').textContent='60:00'
-  }
-  reserve.hidden=false
-  reserve.onclick=()=>setBooking(!booking.classList.contains('reserved'))
-
   const override=$('.override')
   override.hidden=false
   override.onclick=()=>{
